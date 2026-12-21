@@ -1,8 +1,13 @@
 {
   "challenge_module": "Challenge",
   "solution_module": "Solution",
-  "theorem_names": ["PalomarTemplate.main_result"],
-  "definition_names": [],
+  "theorem_names": ["Erdos574.erdos574_false"],
+  "definition_names": [
+    "Erdos574.HasCyc",
+    "Erdos574.CycFree",
+    "Erdos574.ex",
+    "Erdos574.Fk"
+  ],
   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
   "enable_nanoda": true
 }
