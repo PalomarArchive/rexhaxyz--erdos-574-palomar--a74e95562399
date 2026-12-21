@@ -339,6 +339,7 @@ lemma G_card : Fintype.card (V p) = 3 * p ^ 3 := by
   simp only [V, R, L, F, Fintype.card_sum, Fintype.card_prod, ZMod.card, Fintype.card_bool]
   ring
 
+open Classical in
 lemma G_edges_ge : 2 * p ^ 4 ≤ Fintype.card (G p).edgeSet := by
   let vOf (u : L p) (d : F p) : R p :=
     (d, u.2.1 + u.1 * d, u.2.2 + u.1 * (u.2.1 + u.1 * d))
@@ -412,6 +413,7 @@ lemma not_tendsto_one {u : ℕ → ℝ} {ε : ℝ} (hε : 0 < ε)
   obtain ⟨N, hN_ge, hN_big⟩ := hfreq n₀
   exact not_lt_of_ge hN_big (hn₀ N hN_ge)
 
+open Classical in
 theorem erdos574_false :
     ¬ ∀ k ≥ 2, Tendsto (fun n => (ex n (Fk k) : ℝ) / ((n : ℝ) / 2) ^ (1 + 1 / (k : ℝ)))
       atTop (𝓝 1) := by
