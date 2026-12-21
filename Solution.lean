@@ -51,6 +51,7 @@ lemma cycFree_of_iso {V W : Type*} {F : Set ℕ} {G : SimpleGraph V} {G' : Simpl
   · intro i hi
     exact e.map_adj_iff.mpr (hadj i hi)
 
+open Classical in
 lemma le_ex_of_card_eq {V : Type*} [Fintype V] {n : ℕ} {F : Set ℕ} {G : SimpleGraph V}
     (hcard : Fintype.card V = n) (hG : CycFree F G) :
     Fintype.card G.edgeSet ≤ ex n F := by
