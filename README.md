@@ -20,7 +20,7 @@ This refutes the conjectured asymptotic formula.
 
 ## Palomar Registry Submission
 
-This formalization is packaged for verification and registration on the [Palomar Registry](https://palomar-registry.org) via the [Palomar submission form](https://palomar-registry.org).
+This formalization is packaged for verification and registration on the Palomar Registry via the submission form: `https://submit.palomar-registry.org/`
 
 ## References
 
