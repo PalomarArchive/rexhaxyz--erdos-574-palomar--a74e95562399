@@ -3,11 +3,12 @@ version: "v0.4"
 project:
   name: "Disproof of Erdős Problem #574 in Lean 4"
   description: >-
-    A formal disproof in Lean 4 of Erdős Problem #574, which asked whether forbidding two
-    consecutive cycle lengths C_{2k-1} and C_{2k} yields the same leading asymptotic extremal
-    edge count (n/2)^{1 + 1/k} as forbidding only C_{2k}. We formalize the explicit algebraic
-    bipartite construction over Z/pZ due to Füredi, Naor, and Verstraëte (2006) for k = 3,
-    proving that infinitely many {C_5, C_6}-free graphs exceed 1.15 * (n/2)^{4/3} edges.
+    A formal disproof in Lean 4 of Erdős Problem #574, which conjectured that for every
+    k >= 2, the extremal edge count ex(n; {C_{2k-1}, C_{2k}}) for simple graphs on n vertices
+    forbidding both cycle lengths 2k - 1 and 2k is asymptotic to (n/2)^{1 + 1/k}. We formalize
+    the explicit algebraic bipartite construction over Z/pZ due to Füredi, Naor, and
+    Verstraëte (2006) for k = 3, proving that infinitely many {C_5, C_6}-free graphs exceed
+    (23/20) * (n/2)^{4/3} edges and thus refuting the conjectured asymptotic formula.
   authors:
     - "Rafif Abiyu Nofliza"
   license: "Apache-2.0"
