@@ -18,6 +18,10 @@ This refutes the conjectured asymptotic formula.
 - **`formalization.yaml`**: Structured metadata, classification, bibliographic provenance, and review information for the Palomar Registry.
 - **`docbuild/`**: Nested `doc-gen4` project for generating API documentation.
 
+## Palomar Registry Submission
+
+This formalization is packaged for verification and registration on the [Palomar Registry](https://palomar-registry.org) via the [Palomar submission form](https://palomar-registry.org).
+
 ## References
 
 - Zoltán Füredi, Assaf Naor, and Jacques Verstraëte, *On the Turán number for the hexagon*, Advances in Mathematics **203** (2006), no. 2, 476–496.
