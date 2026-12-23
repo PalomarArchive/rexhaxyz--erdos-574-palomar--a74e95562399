@@ -8,7 +8,10 @@ open Filter Topology SimpleGraph
 
 namespace Erdos574
 
-/-- `HasCyc ℓ G` holds if `G` contains a cycle of length `ℓ`. -/
+/-- For `ℓ ≥ 3`, `HasCyc ℓ G` holds if `G` contains a simple cycle of length `ℓ`.
+For shorter lengths, the cyclic adjacency condition holds at `ℓ = 0` on any inhabited
+vertex type (vacuously) and at `ℓ = 2` whenever `G` has an edge (traversing it back and
+forth); `CycFree` restricts attention to `ℓ ≥ 3`. -/
 def HasCyc {V : Type*} (ℓ : ℕ) (G : SimpleGraph V) : Prop := sorry
 
 /-- `CycFree F G` holds if `G` contains no cycle of length `ℓ ≥ 3` with `ℓ ∈ F`. -/
